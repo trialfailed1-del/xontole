@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    
+</head>
+<body class="bg-menu">
+<nav class="navbar">
+    <div class="container">
+        <h1 class="logo">Mie Ayam</h1>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="logout-btn" onclick="logout()">Logout</button></li>
+        </ul>
+    </div>
+</nav>
+<section id="hero" class="hero">
+    <div class="hero-overlay">
+        <div class="hero-content">
+            <h1>Mie Ayam Semesta</h1>
+            <p>Nimati selagi hangat dengan penuh cita rasa yang kuat dari rempah rempah <span>Mie Ayam</span></p>
+            <a href="#menu" class="btn1">Explore the Menu</a>
+        </div>
+    </div>
+</section>
+<section id="about" class="section about">
+    <div class="container about-wrapper">
+        <div class="about-img">
+            <img src="image/foto.jpg" alt="Tentang Mie Ayam" class="hero-img">
+        </div>
+        <div class="about-text">
+            <h2>About <span>Mie Ayam</span></h2>
+            <p>
+                Di <strong>Mie Ayam</strong>, setiap mangkuk bukan hanya makanan tapi sebuah pengalaman. Kami menggunakan rempah rempah pilihan terbaik dari petani lokal yang diolah dengan sepenuh hati</p>
+            </p>
+            <p>
+                Nikmati rasa yang beraneka ragam dan membuat tertagih untuk menikmatinya kembali hanya di tempat kami.</p>
+            <a href="#menu" class="btn about-btn">Explore our Menu</a>
+        </div>
+    </div>
+</section>
+<section id="menu" class="section menu">
+    <div class="container">
+        <h2>Menu List</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="image//foto3.jpg" alt="Mie Ayam" class="hero-img">
+                <div class="menu-info">
+                    <h3>Es Teh</h3>
+                    <p>Es Teh manis dengan hari yang manis.</p>
+                    <p class="price">Rp 3.000</p>
+                    <a class="order-btn" href="#contact">Order Now</a>
+                    
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="image/foto2.jpg" alt="Mie Ayam" class="hero-img">
+                <div class="menu-info">
+                    <h3>Mie Ayam</h3>
+                    <p>Mie Ayam dengan cita rasa rempah rempah lokal.</p>
+                    <p class="price">Rp 13.000</p>
+                    <a class="order-btn" href="#contact">Order Now</a>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="image/foto4.jpg" alt="Mie Ayam" class="hero-img">
+                <div class="menu-info">
+                    <h3>Mie Ayam & Es Teh</h3>
+                    <p>Perpaduan yang sangat cocok dinikmati.</p>
+                    <p class="price">Rp 15.000</p>
+                    <a class="order-btn" href="#contact">Order Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p>If you have any questions or orders, please contact us via the form below.</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan Anda" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>@ 2025 Mie Ayam. Present by Unknown</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
